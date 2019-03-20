@@ -1,5 +1,5 @@
 <link href="https://fonts.googleapis.com/css?family=Source+Code+Pro" rel="stylesheet"> 
-<section class="info">
+<section class="info" style="width: 300px;font-family: 'Source Code Pro', monospace;">
   <div class="todos">
     <div class="todos__header">Todos:</div>
     <div class="todos__file">dark-theme-isis-tub.user.css</div>
